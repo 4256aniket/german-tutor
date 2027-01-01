@@ -28,7 +28,7 @@ Every message you send—whether in German, English, or a mix—triggers a consi
 1. **Attach to Antigravity:**
    * **Web / Desktop:** Go to **Projects** → **New Project** → **Remote** → **+ Add Resource** → **GitHub repository** and select this repo.
    * **CLI:** Run `agy --remote-agent`, type `/projects`, create a new project, and attach this repo.
-2. **Start Practicing:** Open the project from web, mobile, or terminal (`agy --remote-agent --project="German Tutor"`) and send any message in German or English.
+2. **Start Practicing:** Open the project from web, mobile, or terminal (`agy --remote-agent --project="4256aniket/german-tutor"`) and send any message in German or English.
 
 ## Customization
 
